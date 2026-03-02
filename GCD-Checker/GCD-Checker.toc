@@ -1,0 +1,7 @@
+## Interface: 110007
+## Title: GCD Checker
+## Notes: Logs and displays each detected Global Cooldown (GCD) duration in seconds as a scrolling list.
+## Author: nayoad
+## Version: 1.0.0
+
+GCD-Checker.lua
